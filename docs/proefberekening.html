@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proefberekening - Eenvoud en Zekerheid</title>
+  <meta name="description" content="Proefberekening - Eenvoud en Zekerheid">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="index.html">Eenvoud en Zekerheid</a>
+      <nav aria-label="Hoofdmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="ons-voorstel.html">Ons voorstel</a></li>
+          <li><a href="vermogen-belasten.html">Vermogen belasten</a></li>
+          <li><a href="experimenten.html">Experimenten</a></li>
+          <li><a href="andermans-ideeen.html">Andermans ideeën</a></li>
+          <li><a href="politiek-stelsel.html">Politiek stelsel</a></li>
+          <li><a href="partijprogrammas.html">Partijprogramma's</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Proefberekening</h1>
+<p>Met deze proefberekening kunt u een indicatie krijgen van het effect
+van het voorstel op het besteedbare inkomen van uw huishouden,
+vergeleken met de huidige situatie.</p>
+<form id="proefberekening-form" class="calculator">
+  <label>
+    Huishoudtype
+    <select name="huishoudtype">
+      <option value="alleenstaand">Alleenstaand</option>
+      <option value="eenverdiener">Eenverdiener (100/0)</option>
+      <option value="anderhalfverdiener">Anderhalfverdieners (66/33)</option>
+      <option value="tweeverdiener">Tweeverdieners (50/50)</option>
+    </select>
+  </label>
+  <label>
+    Bruto jaarinkomen persoon 1 (€)
+    <input type="number" name="inkomen1" min="0" step="500" value="40000">
+  </label>
+  <label id="partner-inkomen-veld">
+    Bruto jaarinkomen partner (€)
+    <input type="number" name="inkomen2" min="0" step="500" value="0">
+  </label>
+  <div class="calc-grid">
+    <label>
+      Kinderen 0–5 jaar
+      <input type="number" name="kind0" min="0" step="1" value="0">
+    </label>
+    <label>
+      Kinderen 6–11 jaar
+      <input type="number" name="kind6" min="0" step="1" value="0">
+    </label>
+    <label>
+      Kinderen 12–15 jaar
+      <input type="number" name="kind12" min="0" step="1" value="0">
+    </label>
+    <label>
+      Kinderen 16–17 jaar
+      <input type="number" name="kind16" min="0" step="1" value="0">
+    </label>
+  </div>
+  <button type="submit">Bereken</button>
+</form>
+<div id="proefberekening-resultaat" aria-live="polite"></div>
+<h2 id="aannames">Aannames</h2>
+<p>Deze berekening is een vereenvoudigde indicatie en geen officiële
+berekening. De berekening gaat uit van:</p>
+<ul>
+<li>twee volwassenen in de leeftijd 21–67 jaar, of één volwassene bij
+alleenstaand;</li>
+<li>een basisinkomen van € 1530 per volwassene per maand;</li>
+<li>de voorgestelde schijven en tarieven in box 1;</li>
+<li>de voorgestelde kinderbijslagbedragen;</li>
+<li>een vereenvoudigde weergave van de huidige inkomstenbelasting,
+heffingskortingen, zorgtoeslag en kinderbijslag;</li>
+<li>geen huurtoeslag, kindgebonden budget, kinderopvangtoeslag,
+vermogen, pensioenopbouw of lokale regelingen.</li>
+</ul>
+<p>
+<a href="ons-voorstel.html">← Terug naar Ons voorstel</a>
+</p>
+<script src="js/proefberekening.js"></script>
+  </main>
+  <footer class="site-footer">
+    <p>Platform Eenvoud en Zekerheid &mdash; eenvoud en zekerheid in de bestaanszekerheid.</p>
+  </footer>
+</body>
+</html>
