@@ -2,14 +2,20 @@
 title: Finland werklozen
 ---
 
-In Finland is tussen 2017 en 2018 een basisinkomenexperiment uitgevoerd onder werklozen.
+## Specificaties
 
-## Waar ging het om?
+In Finland liep tussen 2017 en 2018 een basisinkomenexperiment onder werklozen. Ongeveer tweeduizend werkloze deelnemers ontvingen een vast maandelijks bedrag van € 560, terwijl een controlegroep het bestaande stelsel hield. De deelnemers waren geselecteerd op werkloosheid en het experiment was tijdelijk.
 
-Ongeveer tweeduizend werkloze deelnemers ontvingen een vast maandelijks bedrag, terwijl een controlegroep het bestaande stelsel hield. De deelnemers waren geselecteerd op werkloosheid en het experiment was tijdelijk.
+## Doel
 
-## Welke conclusies zijn mogelijk?
+Het experiment onderzocht of een onvoorwaardelijk basisinkomen werklozen beter ondersteunt bij het vinden van werk en of het hun welbevinden en financiële zekerheid verbetert ten opzichte van het bestaande uitkeringsstelsel.
 
-De onderzoekers vonden verbeteringen in welbevinden en vertrouwen, terwijl het effect op werkgelegenheid beperkt was. Omdat het ging om een tijdelijke uitkering aan een specifieke groep werklozen, is het geen test van een universeel en onvoorwaardelijk basisinkomen voor alle volwassenen.
+## Resultaten
+
+De onderzoekers vonden verbeteringen in welbevinden, vertrouwen en ervaren gezondheid. Het effect op de werkgelegenheid was beperkt. Omdat het ging om een tijdelijke uitkering aan een specifieke groep werklozen, is het geen test van een universeel basisinkomen voor alle volwassenen.
+
+## Relevantie
+
+De Finse resultaten ondersteunen het belang van zekerheid en eenvoud in de inkomensondersteuning. Ze laten ook zien dat een experiment met een beperkte doelgroep en tijdelijke duur niet automatisch iets zegt over de effecten van een permanent landelijk basisinkomen.
 
 <p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

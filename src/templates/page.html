@@ -11,17 +11,17 @@
 <body>
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="brand" href="index.html">Eenvoud en Zekerheid</a>
+      <span class="brand">Platform EENVOUD en ZEKERHEID</span>
       <nav aria-label="Hoofdmenu">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="ons-voorstel.html">Ons voorstel</a></li>
-          <li><a href="vermogen-belasten.html">Vermogen belasten</a></li>
-          <li><a href="experimenten.html">Experimenten</a></li>
-          <li><a href="andermans-ideeen.html">Andermans ideeën</a></li>
-          <li><a href="politiek-stelsel.html">Politiek stelsel</a></li>
-          <li><a href="partijprogrammas.html">Partijprogramma's</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html"$if(active_home)$ aria-current="page"$endif$>Home</a></li>
+          <li><a href="ons-voorstel.html"$if(active_ons_voorstel)$ aria-current="page"$endif$>Ons voorstel</a></li>
+          <li><a href="vermogen-belasten.html"$if(active_vermogen_belasten)$ aria-current="page"$endif$>Vermogen belasten</a></li>
+          <li><a href="experimenten.html"$if(active_experimenten)$ aria-current="page"$endif$>Experimenten</a></li>
+          <li><a href="andermans-ideeen.html"$if(active_andermans_ideeen)$ aria-current="page"$endif$>Andermans ideeën</a></li>
+          <li><a href="politiek-stelsel.html"$if(active_politiek_stelsel)$ aria-current="page"$endif$>Politiek stelsel</a></li>
+          <li><a href="partijprogrammas.html"$if(active_partijprogrammas)$ aria-current="page"$endif$>Partijprogramma's</a></li>
+          <li><a href="contact.html"$if(active_contact)$ aria-current="page"$endif$>Contact</a></li>
         </ul>
       </nav>
     </div>

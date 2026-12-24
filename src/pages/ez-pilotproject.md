@@ -2,13 +2,19 @@
 title: E&Z voorstel pilotproject
 ---
 
-Eenvoud en Zekerheid stelt een eigen opzet voor een pilotproject voor.
+## Specificaties
 
-## Waar gaat het om?
+Eenvoud en Zekerheid stelt een eigen opzet voor een pilotproject voor. Het project is nog niet uitgevoerd. Het doel is om het beoogde stelsel zo goed mogelijk te benaderen binnen de mogelijkheden van een tijdelijke pilot. Omdat een pilot de nieuwe werkelijkheid niet perfect kan nabootsen, moeten de uitkomsten met voorzichtigheid worden geïnterpreteerd.
 
-Het doel is om het beoogde stelsel zo goed mogelijk te benaderen binnen de mogelijkheden van een pilot. Daarbij wordt onderzocht wat de effecten zijn op bestaanszekerheid, eenvoud en uitvoerbaarheid. Omdat een pilot de nieuwe werkelijkheid niet perfect kan nabootsen, moeten de uitkomsten met de nodige voorzichtigheid worden geïnterpreteerd.
+## Doel
 
-## Welke conclusies zijn mogelijk?
+Met de pilot wil Eenvoud en Zekerheid praktische ervaring opdoen met de effecten van het voorstel op bestaanszekerheid, eenvoud en uitvoerbaarheid.
+
+## Resultaten
+
+Er zijn nog geen resultaten beschikbaar. De pilot moet nog worden uitgewerkt en uitgevoerd.
+
+## Relevantie
 
 Een pilot kan praktische ervaringen opleveren en een indicatie geven van effecten. De definitieve beoordeling van het voorstel blijft afhankelijk van de volledige financiële en sociaal-fiscale analyse in de Nota Eenvoud en Zekerheid.
 

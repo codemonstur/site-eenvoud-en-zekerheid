@@ -13,7 +13,19 @@ build: ## Render the pages to docs with pandoc
 	@-cp -r src/static/. docs/ 2> /dev/null || true
 	@for f in src/pages/*.md; do \
 		[ -e "$$f" ] || continue; \
-		pandoc "$$f" -o "docs/$$(basename "$${f%.md}.html")" --template=src/templates/page.html || exit 1; \
+		name=$$(basename "$${f%.md}"); \
+		active_var=""; \
+		case "$$name" in \
+			ons-voorstel|definitie-basisinkomen|specificatie-bedragen|apart-of-via-nib|tarieven-inkomstenbelasting|financieringsoverzicht|lijst-besparingen|inkomenseffecten|proefberekening|volledige-nota|waarom-obi) active_var="active_ons_voorstel" ;; \
+			vermogen-belasten|box-2|box-3|eigen-huis|erfbelasting|schenkingen|bedrijfsopvolging|pensioenvermogens|betaaltax) active_var="active_vermogen_belasten" ;; \
+			experimenten|nl-gemeenten-regelluwe-bijstand|nl-universiteit-leiden-lab-experiment|canada-mincome|finland-werklozen|ierland-kunstenaars|vs-gezondheid-jonge-minima|duitsland-diw-grundeinkommen|ez-pilotproject|kenia-givedirectly|vs-stockton-seed|canada-ontario-basic-income-pilot|india-madhya-pradesh-uct|namibie-basic-income-grant|brazilie-quatinga-velho|brazilie-marica-basic-income|oeganda-busibi-eight-pilot|zuid-korea-gyeonggi-basic-income|zuid-korea-rural-basic-income-pilot|spanje-b-mincome|duitsland-mein-grundeinkommen|vs-new-jersey-inkomensondersteuning|vs-gary-inkomensondersteuning|vs-rural-inkomensondersteuning|vs-seattle-denver-inkomensondersteuning|vs-alaska-permanent-fund-dividend|iran-cash-transfer-programma|macau-wealth-partaking-scheme) active_var="active_experimenten" ;; \
+			andermans-ideeen|nl2040-garantie-inkomen|ipe-huishoudtoeslagen|wouter-keller-standaardtoelage) active_var="active_andermans_ideeen" ;; \
+			politiek-stelsel|tweede-kamer|eerste-kamer|provinciale-staten|onverenigbare-functies) active_var="active_politiek_stelsel" ;; \
+			partijprogrammas) active_var="active_partijprogrammas" ;; \
+			contact) active_var="active_contact" ;; \
+		esac; \
+		pandoc "$$f" -o "docs/$$name.html" --template=src/templates/page.html \
+			$${active_var:+--metadata "$$active_var=true"} || exit 1; \
 	done
 
 serve: ## Serve the site locally on PORT (default 8080)

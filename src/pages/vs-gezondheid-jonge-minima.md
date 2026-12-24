@@ -2,14 +2,20 @@
 title: VS gezondheid jonge minima
 ---
 
-In de Verenigde Staten is onderzoek gedaan naar de effecten van financiële ondersteuning op de gezondheid en ontwikkeling van jonge kinderen in arme gezinnen.
+## Specificaties
 
-## Waar ging het om?
+In de Verenigde Staten is onderzoek gedaan naar de effecten van tijdelijke financiële ondersteuning op de gezondheid en ontwikkeling van jonge kinderen en hun moeders in gezinnen met een laag inkomen. De ondersteuning was gericht op een specifieke doelgroep en had een beperkte looptijd. Het ging niet om een universeel onvoorwaardelijk basisinkomen.
 
-Gezinnen met een laag inkomen ontvingen een tijdelijke, gerichte financiële ondersteuning. Het ging om een specifieke doelgroep en een beperkte looptijd, niet om een universeel basisinkomen.
+## Doel
 
-## Welke conclusies zijn mogelijk?
+Het onderzoek wilde nagaan of meer financiële zekerheid in de eerste levensjaren bijdraagt aan betere gezondheid, ontwikkeling en welbevinden van jonge kinderen en hun ouders.
 
-Het onderzoek kan inzicht geven in de relatie tussen inkomensondersteuning en de gezondheid en ontwikkeling van kinderen. De uitkomsten zijn niet direct te vertalen naar de brede sociaal-fiscale hervorming die Eenvoud en Zekerheid voorstelt.
+## Resultaten
+
+Het onderzoek geeft inzicht in de relatie tussen inkomensondersteuning en de gezondheid en ontwikkeling van kinderen. De uitkomsten zijn verbonden met de specifieke doelgroep, de tijdelijke ondersteuning en de Amerikaanse context.
+
+## Relevantie
+
+De resultaten zijn relevant voor het verband tussen bestaanszekerheid en gezondheid, maar niet direct te vertalen naar de brede sociaal-fiscale hervorming die Eenvoud en Zekerheid voorstelt.
 
 <p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

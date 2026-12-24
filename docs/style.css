@@ -50,7 +50,7 @@ a:focus-visible {
 .site-header__inner,
 main,
 .site-footer {
-  max-width: 52rem;
+  max-width: 72rem;
   margin: 0 auto;
   padding-left: 1.5rem;
   padding-right: 1.5rem;
@@ -59,6 +59,7 @@ main,
 .site-header__inner {
   padding-top: 1rem;
   padding-bottom: 0.75rem;
+  text-align: center;
 }
 
 .brand {
@@ -73,6 +74,7 @@ main,
 .site-header nav ul {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.25rem 1rem;
   margin: 0;
   padding: 0;
@@ -87,6 +89,13 @@ main,
 .site-header nav a:hover,
 .site-header nav a:focus-visible {
   text-decoration: underline;
+}
+
+.site-header nav a[aria-current="page"] {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 main {

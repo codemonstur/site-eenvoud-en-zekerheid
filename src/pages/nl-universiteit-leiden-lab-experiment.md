@@ -2,14 +2,20 @@
 title: NL Univ. Leiden lab-experiment
 ---
 
-Aan de Universiteit Leiden is een laboratoriumexperiment uitgevoerd naar de effecten van een basisinkomen-achtige uitkering op het gedrag van deelnemers.
+## Specificaties
 
-## Waar ging het om?
+Aan de Universiteit Leiden is een laboratoriumexperiment uitgevoerd met een tijdelijke basisinkomen-achtige uitkering aan proefpersonen. De deelnemers vormden een kleine, geselecteerde groep en de omstandigheden waren kunstmatig en gecontroleerd.
 
-Het betrof een gecontroleerd lab-experiment met een tijdelijke uitkering onder proefpersonen. De omstandigheden zijn kunstmatig en de deelnemers vormen geen representatieve groep van de Nederlandse bevolking.
+## Doel
 
-## Welke conclusies zijn mogelijk?
+Het experiment wilde het gedrag van deelnemers onder gecontroleerde omstandigheden onderzoeken, bijvoorbeeld hoe zij omgaan met een tijdelijke onvoorwaardelijke uitkering.
 
-Een lab-experiment kan inzicht geven in bepaald gedrag onder gecontroleerde omstandigheden. Het kan geen uitsluitsel geven over de langetermijneffecten van een landelijk, onvoorwaardelijk basisinkomen in de echte samenleving.
+## Resultaten
+
+Een lab-experiment kan inzicht geven in bepaald gedrag en in de werking van een onderzoeksopzet. De uitkomsten zijn echter beperkt houdbaar buiten de laboratoriumsetting en geven geen beeld van langetermijneffecten in de echte samenleving.
+
+## Relevantie
+
+Het experiment is nuttig om hypothesen te vormen en mechanismen te verkennen. Het kan geen uitsluitsel geven over de effecten van een landelijk, permanent en onvoorwaardelijk basisinkomen.
 
 <p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>
