@@ -17,5 +17,3 @@ Het experiment liet een beperkte daling van het aantal gewerkte uren zien, voora
 ## Relevantie
 
 Het experiment is een historische bron over gegarandeerde inkomens en arbeidsprikkels. Het test geen universeel onvoorwaardelijk basisinkomen en de uitkomsten zijn niet direct bruikbaar voor het Eenvoud en Zekerheid-voorstel.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

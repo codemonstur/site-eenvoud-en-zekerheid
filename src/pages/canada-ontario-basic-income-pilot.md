@@ -17,5 +17,3 @@ De volledige wetenschappelijke evaluatie is nooit afgerond omdat het project voo
 ## Relevantie
 
 Ontario laat zien hoe belangrijk continuïteit en politieke stabiliteit zijn voor bestaanszekerheid en onderzoek. Het was een gegarandeerd inkomen met afbouw, geen UBI, en de voortijdige stop maakt het lastig conclusies te trekken.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

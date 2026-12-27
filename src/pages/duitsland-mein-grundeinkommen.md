@@ -17,5 +17,3 @@ Deelnemers beschrijven positieve ervaringen met meer ruimte en zekerheid. Door d
 ## Relevantie
 
 Het project laat zien dat particuliere financiering en loting een basisinkomen kunnen realiseren en geeft inzicht in de ervaringen van ontvangers. Als beleidsexperiment is het beperkt bruikbaar door de opzet en het ontbreken van een controleerbare vergelijking.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

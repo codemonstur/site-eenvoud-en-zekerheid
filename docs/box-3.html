@@ -9,19 +9,112 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header site-header--hero">
     <div class="site-header__inner">
       <span class="brand">Platform EENVOUD en ZEKERHEID</span>
       <nav aria-label="Hoofdmenu">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="ons-voorstel.html">Ons voorstel</a></li>
-          <li><a href="vermogen-belasten.html" aria-current="page">Vermogen belasten</a></li>
-          <li><a href="experimenten.html">Experimenten</a></li>
-          <li><a href="andermans-ideeen.html">Andermans ideeën</a></li>
-          <li><a href="politiek-stelsel.html">Politiek stelsel</a></li>
-          <li><a href="partijprogrammas.html">Partijprogramma's</a></li>
-          <li><a href="contact.html">Contact</a></li>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html">Home</a></li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="ons-voorstel.html">Ons voorstel</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-ons-voorstel" aria-label="Submenu Ons voorstel openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-ons-voorstel">
+              <li><a href="definitie-basisinkomen.html">Definitie basisinkomen</a></li>
+              <li><a href="specificatie-bedragen.html">Specificatie bedragen</a></li>
+              <li><a href="apart-of-via-nib.html">Apart of via Negatieve I.B.?</a></li>
+              <li><a href="tarieven-inkomstenbelasting.html">Tarieven inkomstenbelasting</a></li>
+              <li><a href="financieringsoverzicht.html">Financieringsoverzicht</a></li>
+              <li><a href="lijst-besparingen.html">Lijst van de besparingen</a></li>
+              <li><a href="inkomenseffecten.html">Inkomenseffecten</a></li>
+              <li><a href="proefberekening.html">Proefberekening</a></li>
+              <li><a href="volledige-nota.html">Volledige tekst Nota E&amp;Z</a></li>
+              <li><a href="waarom-obi.html">Waarom een stelsel met OBi?</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="andermans-ideeen.html">Andermans ideeën</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-andermans-ideeen" aria-label="Submenu Andermans ideeën openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-andermans-ideeen">
+              <li><a href="nl2040-garantie-inkomen.html">NL2040 Garantie-inkomen</a></li>
+              <li><a href="ipe-huishoudtoeslagen.html">IPE Huishoudtoe(s)lagen</a></li>
+              <li><a href="wouter-keller-standaardtoelage.html">Wouter Keller Standaardtoelage</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="experimenten.html">Experimenten</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-experimenten" aria-label="Submenu Experimenten openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-experimenten">
+              <li><a href="nl-gemeenten-regelluwe-bijstand.html">NL gemeenten regelluwe bijstand</a></li>
+              <li><a href="nl-universiteit-leiden-lab-experiment.html">NL Univ. Leiden lab-experiment</a></li>
+              <li><a href="canada-mincome.html">Canada MinCome project</a></li>
+              <li><a href="finland-werklozen.html">Finland werklozen</a></li>
+              <li><a href="ierland-kunstenaars.html">Ierland kunstenaars</a></li>
+              <li><a href="vs-gezondheid-jonge-minima.html">VS gezondheid jonge minima</a></li>
+              <li><a href="duitsland-diw-grundeinkommen.html">Duitsland DIW Grundeinkommen</a></li>
+              <li><a href="ez-pilotproject.html">E&amp;Z voorstel pilotproject</a></li>
+              <li><a href="vs-stockton-seed.html">VS Stockton SEED</a></li>
+              <li><a href="canada-ontario-basic-income-pilot.html">Canada Ontario Basic Income Pilot</a></li>
+              <li><a href="spanje-b-mincome.html">Spanje B-MINCOME</a></li>
+              <li><a href="duitsland-mein-grundeinkommen.html">Duitsland Mein Grundeinkommen</a></li>
+              <li><a href="vs-new-jersey-inkomensondersteuning.html">VS New Jersey Income Maintenance Experiment</a></li>
+              <li><a href="vs-gary-inkomensondersteuning.html">VS Gary Income Maintenance Experiment</a></li>
+              <li><a href="vs-rural-inkomensondersteuning.html">VS Rural Income Maintenance Experiment</a></li>
+              <li><a href="vs-seattle-denver-inkomensondersteuning.html">VS Seattle-Denver Income Maintenance Experiment</a></li>
+              <li><a href="vs-alaska-permanent-fund-dividend.html">VS Alaska Permanent Fund Dividend</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="vermogen-belasten.html" aria-current="page">Vermogen belasten</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-vermogen-belasten" aria-label="Submenu Vermogen belasten openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-vermogen-belasten">
+              <li><a href="box-2.html">Box 2</a></li>
+              <li><a href="box-3.html">Box 3</a></li>
+              <li><a href="eigen-huis.html">Eigen huis</a></li>
+              <li><a href="erfbelasting.html">Erfbelasting</a></li>
+              <li><a href="schenkingen.html">Schenkingen</a></li>
+              <li><a href="bedrijfsopvolging.html">Bedrijfsopvolging</a></li>
+              <li><a href="pensioenvermogens.html">Pensioenvermogens</a></li>
+              <li><a href="betaaltax.html">Betaaltax</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="politiek-stelsel.html">Politiek stelsel</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-politiek-stelsel" aria-label="Submenu Politiek stelsel openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-politiek-stelsel">
+              <li><a href="tweede-kamer.html">Tweede Kamer</a></li>
+              <li><a href="eerste-kamer.html">Eerste Kamer</a></li>
+              <li><a href="provinciale-staten.html">Provinciale Staten</a></li>
+              <li><a href="onverenigbare-functies.html">Onverenigbare functies</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="partijprogrammas.html">Partijprogramma's</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-partijprogrammas" aria-label="Submenu Partijprogramma's openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-partijprogrammas">
+              <li><a href="pro.html">PRO (v/h GL en PvdA)</a></li>
+              <li><a href="vvd.html">VVD</a></li>
+              <li><a href="d66.html">D66</a></li>
+              <li><a href="bbb.html">BBB</a></li>
+              <li><a href="cda.html">CDA</a></li>
+              <li><a href="sgp.html">SGP</a></li>
+              <li><a href="christenunie.html">ChristenUnie (CU)</a></li>
+              <li><a href="volt.html">Volt</a></li>
+              <li><a href="ja21.html">JA21</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -35,12 +128,12 @@ rendement en de juridische eisen vanuit het EVRM zorgvuldig op elkaar
 moeten worden afgestemd.</p>
 <p>De aandacht is begrijpelijkerwijs vooral op box 3 gericht, maar
 vermogen kan ook op andere manieren worden belast.</p>
-<p>
-<a href="vermogen-belasten.html">← Terug naar Vermogen belasten</a>
-</p>
   </main>
   <footer class="site-footer">
-    <p>Platform Eenvoud en Zekerheid &mdash; eenvoud en zekerheid in de bestaanszekerheid.</p>
+    <p>Platform Eenvoud en Zekerheid &mdash; naar een begrijpelijk en effectief sociaal-fiscaal stelsel.</p>
   </footer>
+  <script src="js/menu.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/overlay.js" defer></script>
 </body>
 </html>

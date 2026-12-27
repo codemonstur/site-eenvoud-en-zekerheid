@@ -57,6 +57,5 @@ Deze berekening is een vereenvoudigde indicatie en geen officiële berekening. D
 - een vereenvoudigde weergave van de huidige inkomstenbelasting, heffingskortingen, zorgtoeslag en kinderbijslag;
 - geen huurtoeslag, kindgebonden budget, kinderopvangtoeslag, vermogen, pensioenopbouw of lokale regelingen.
 
-<p><a href="ons-voorstel.html">&larr; Terug naar Ons voorstel</a></p>
 
 <script src="js/proefberekening.js"></script>

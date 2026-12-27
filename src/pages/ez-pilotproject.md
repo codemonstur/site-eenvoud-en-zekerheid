@@ -17,5 +17,3 @@ Er zijn nog geen resultaten beschikbaar. De pilot moet nog worden uitgewerkt en 
 ## Relevantie
 
 Een pilot kan praktische ervaringen opleveren en een indicatie geven van effecten. De definitieve beoordeling van het voorstel blijft afhankelijk van de volledige financiële en sociaal-fiscale analyse in de Nota Eenvoud en Zekerheid.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

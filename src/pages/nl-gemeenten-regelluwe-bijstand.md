@@ -17,5 +17,3 @@ De uitkomsten verschilden per gemeente. Verschillende experimenten lieten positi
 ## Relevantie
 
 De experimenten laten zien dat eenvoud en vertrouwen in de uitvoering van belang kunnen zijn voor bestaanszekerheid. Ze zeggen echter weinig over een onvoorwaardelijk basisinkomen, omdat de doelgroep, de hoogte van de uitkering en de voorwaarden wezenlijk anders zijn.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

@@ -17,5 +17,3 @@ Het experiment liet zien dat een gegarandeerd minimuminkomen armoede en stress k
 ## Relevantie
 
 De resultaten zijn nuttig voor de discussie over een gegarandeerd minimuminkomen en de rol van begeleiding. Ze zijn verbonden met de specifieke doelgroep, de aanvullende begeleiding en de stedelijke context van Barcelona en niet direct te vertalen naar een landelijk basisinkomen.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

@@ -1,5 +1,6 @@
 ---
 title: Definitie basisinkomen
+bodyclass: page-definitie-basisinkomen
 ---
 
 Het begrip 'basisinkomen' kent geen officiële, algemeen erkende definitie. Zelfs de Nederlandse Vereniging Basisinkomen (VBi) is er niet heel duidelijk over. Het internationale verband, 'Basic Income Earth Network' (BIEN), geeft vijf 'characteristics': periodiek, in geld, individueel, universeel en onvoorwaardelijk.
@@ -19,5 +20,3 @@ Een individueel basisinkomen is in onze definitie een basisinkomen waarbij noch 
 ## Wat is het basisinkomen niet?
 
 Geen 'gratis geld', geen liefdadigheid, geen oplossing voor alles, geen werklozenuitkering, etc.
-
-<p><a href="ons-voorstel.html">&larr; Terug naar Ons voorstel</a></p>

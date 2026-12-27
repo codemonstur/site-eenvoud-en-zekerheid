@@ -17,5 +17,3 @@ De gevonden effecten waren beperkt. De onderzoekspopulatie bestond vooral uit al
 ## Relevantie
 
 Gary is een van de historische Amerikaanse inkomensondersteuningsexperimenten. Het laat zien hoe onderzoekers eerder probeerden werkprikkels en gezinsuitkomsten te meten, maar het test geen UBI.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

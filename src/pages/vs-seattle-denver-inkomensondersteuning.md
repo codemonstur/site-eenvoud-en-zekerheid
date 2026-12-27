@@ -17,5 +17,3 @@ De onderzoekers vonden een beperkte daling van het arbeidsaanbod, die bij sommig
 ## Relevantie
 
 Seattle-Denver is het grootste en langstlopende Amerikaanse NIT-experiment en levert waardevolle inzichten over werkprikkels. Het is geen test van een universeel basisinkomen en de context verschilt sterk van de Nederlandse.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

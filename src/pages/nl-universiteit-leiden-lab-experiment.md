@@ -17,5 +17,3 @@ Een lab-experiment kan inzicht geven in bepaald gedrag en in de werking van een 
 ## Relevantie
 
 Het experiment is nuttig om hypothesen te vormen en mechanismen te verkennen. Het kan geen uitsluitsel geven over de effecten van een landelijk, permanent en onvoorwaardelijk basisinkomen.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

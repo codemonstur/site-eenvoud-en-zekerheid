@@ -1,22 +1,22 @@
 ---
 title: Inkomenseffecten
+bodyclass: page-inkomenseffecten
 ---
 
-De inkomenseffecten van het voorstel worden bekeken voor vier huishoudtypen:
-
-| Huishoudtype | Verdeling |
-|---|---|
-| Alleenstaand | 1 volwassene |
-| Eenverdiener | 100/0 |
-| Anderhalfverdieners | 66/33 |
-| Tweeverdieners | 50/50 |
-
-Het voorstel is zo vormgegeven dat:
-
-- besteedbare inkomens tot modaal erop vooruitgaan;
-- inkomens tussen modaal en drie maal modaal ongeveer gelijk blijven;
-- inkomens vanaf drie maal modaal (circa € 145.000 per jaar) er in toenemende mate iets op achteruitgaan.
-
-Voor een indicatie van de gevolgen voor een specifieke situatie kunt u de [proefberekening](proefberekening.html) gebruiken.
-
-<p><a href="ons-voorstel.html">&larr; Terug naar Ons voorstel</a></p>
+```{=html}
+<div class="inkomenseffecten__opties" role="radiogroup" aria-label="Huishoudtype">
+  <label class="inkomenseffecten__optie"><input type="radio" name="huishoudtype" value="alleenstaande" checked> Alleenstaande</label>
+  <label class="inkomenseffecten__optie"><input type="radio" name="huishoudtype" value="eenverdiener"> Eénverdiener</label>
+  <label class="inkomenseffecten__optie"><input type="radio" name="huishoudtype" value="anderhalfverdieners"> Anderhalfverdieners</label>
+  <label class="inkomenseffecten__optie"><input type="radio" name="huishoudtype" value="tweeverdieners"> Tweeverdieners</label>
+</div>
+<table class="inkomenseffecten">
+  <tbody>
+    <tr>
+      <td class="inkomenseffecten__graph">
+        <img class="inkomenseffecten__chart" src="inkomenseffecten-h1.svg" alt="Lijngrafiek van de inkomenseffecten per bruto maandloon: huidig nettoloon, inkomen met zorg- en huurtoeslag, nieuw nettoloon met basisinkomen (OBi) van € 1530 en het bijstandsniveau.">
+      </td>
+    </tr>
+  </tbody>
+</table>
+```

@@ -17,5 +17,3 @@ De uitkomsten waren bescheiden. De tijdelijke, gerichte opzet en de specifieke r
 ## Relevantie
 
 Het experiment is een historische bron over inkomensondersteuning op het platteland. Het test geen UBI en de uitkomsten zijn niet direct te vergelijken met een landelijk stelsel als Eenvoud en Zekerheid.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

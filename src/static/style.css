@@ -7,6 +7,8 @@
   --muted: #5b6670;
   --border: #d8dee4;
   --card: #f6f8fa;
+  --card-tint: #e3edf7;
+  --required: #cf222e;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -18,11 +20,17 @@
     --muted: #a7b3be;
     --border: #2d363e;
     --card: #1a2128;
+    --card-tint: #24384b;
+    --required: #ff7b72;
   }
 }
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -43,9 +51,53 @@ a:focus-visible {
 }
 
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
   border-bottom: 1px solid var(--border);
   background: var(--card);
 }
+
+.site-header--hero {
+  border-bottom-color: #a8c4e2;
+  background:
+    linear-gradient(180deg, rgba(24, 44, 70, 0.58) 0%, rgba(24, 44, 70, 0.28) 100%),
+    url("inclusion-extended.jpg") center 58% / cover no-repeat;
+}
+
+.site-header--hero .brand {
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55), 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.site-header--hero .nav-list > .nav-item > a,
+.site-header--hero .nav-list > .nav-item > .nav-item__row > a {
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.site-header--hero .nav-list > .nav-item > a:hover,
+.site-header--hero .nav-list > .nav-item > a:focus-visible,
+.site-header--hero .nav-list > .nav-item > .nav-item__row > a:hover,
+.site-header--hero .nav-list > .nav-item > .nav-item__row > a:focus-visible {
+  color: #eef5ff;
+}
+
+.site-header--hero nav a[aria-current="page"] {
+  color: #ffffff;
+  text-decoration-color: rgba(255, 255, 255, 0.95);
+}
+
+.site-header--hero .submenu-toggle {
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.site-header--hero .submenu-toggle:hover,
+.site-header--hero .submenu-toggle:focus-visible {
+  color: #ffffff;
+}
+
 
 .site-header__inner,
 main,
@@ -66,12 +118,12 @@ main,
   display: inline-block;
   margin-bottom: 0.5rem;
   color: var(--text);
-  font-size: 1.25rem;
+  font-size: 2.5rem;
   font-weight: 700;
   text-decoration: none;
 }
 
-.site-header nav ul {
+.site-header nav .nav-list {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -81,9 +133,24 @@ main,
   list-style: none;
 }
 
+.site-header nav .nav-item {
+  position: relative;
+}
+
+.site-header nav .nav-item__row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.15rem;
+}
+
 .site-header nav a {
   text-decoration: none;
   font-size: 0.95rem;
+}
+
+.site-header nav .nav-list > .nav-item > a,
+.site-header nav .nav-list > .nav-item > .nav-item__row > a {
+  font-weight: 700;
 }
 
 .site-header nav a:hover,
@@ -93,14 +160,142 @@ main,
 
 .site-header nav a[aria-current="page"] {
   color: var(--text);
-  font-weight: 700;
   text-decoration: underline;
+  text-decoration-thickness: 2px;
   text-underline-offset: 0.2em;
 }
 
+.submenu-toggle {
+  padding: 0.1rem 0.25rem;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 0.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.submenu-toggle:hover,
+.submenu-toggle:focus-visible {
+  color: var(--accent-dark);
+}
+
+.site-header nav .submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  min-width: 16rem;
+  max-width: min(85vw, 26rem);
+  max-height: 70vh;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card);
+  box-shadow: 0 0.4rem 1.2rem rgba(0, 0, 0, 0.18);
+  list-style: none;
+  text-align: left;
+}
+
+.site-header nav .nav-item:hover > .submenu,
+.site-header nav .nav-item:focus-within > .submenu,
+.site-header nav .nav-item.is-open > .submenu {
+  display: block;
+}
+
+.site-header nav .submenu li + li {
+  border-top: 1px solid var(--border);
+}
+
+.site-header nav .submenu a {
+  display: block;
+  padding: 0.2rem 0.15rem;
+}
+
 main {
+  position: relative;
   padding-top: 2rem;
   padding-bottom: 3rem;
+}
+
+main:has(.choice-list) {
+  padding-bottom: 1rem;
+}
+
+.page-definitie-basisinkomen main {
+  padding-bottom: 0;
+}
+
+.page-definitie-basisinkomen main > :last-child {
+  margin-bottom: 0;
+}
+
+.page-specificatie-bedragen main {
+  padding-bottom: 0;
+}
+
+.page-specificatie-bedragen main > :last-child {
+  margin-bottom: 0;
+}
+
+.page-tarieven-inkomstenbelasting main {
+  padding-bottom: 0;
+}
+
+.page-tarieven-inkomstenbelasting main > :last-child {
+  margin-bottom: 0;
+}
+
+.choice-clear {
+  clear: left;
+}
+
+.choice-list {
+  float: left;
+  margin: 0 1.5rem 1rem 0;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--card-tint);
+}
+
+.choice-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.choice-list li + li {
+  border-top: 1px solid var(--border);
+}
+
+.choice-list a {
+  display: block;
+  padding: 0.25rem 0.15rem;
+  font-weight: 600;
+}
+
+.choice-list a[aria-current="page"] {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+@media (min-width: 108rem) {
+  .choice-list {
+    position: absolute;
+    top: 2rem;
+    right: calc(100% + 2rem);
+    float: none;
+    width: 14rem;
+    margin: 0;
+  }
 }
 
 h1,
@@ -140,8 +335,207 @@ th {
   background: var(--card);
 }
 
+.table-specificatie table {
+  table-layout: fixed;
+  width: auto;
+}
+
+.table-specificatie col {
+  width: auto !important;
+}
+
+.table-specificatie th {
+  white-space: nowrap;
+}
+
+.table-specificatie th:nth-child(1) {
+  width: 32rem;
+}
+
+.table-specificatie th:nth-child(2) {
+  width: calc(16ch + 1.6rem);
+}
+
+.table-specificatie th:nth-child(3) {
+  width: calc(10ch + 1.6rem);
+}
+
+.table-specificatie th:nth-child(2),
+.table-specificatie th:nth-child(3),
+.table-specificatie td:nth-child(2),
+.table-specificatie td:nth-child(3) {
+  text-align: center;
+}
+
+.table-specificatie .num {
+  display: inline-block;
+  text-align: right;
+}
+
+.table-specificatie td:nth-child(2) .num {
+  width: 5.5rem;
+}
+
+.table-specificatie td:nth-child(3) .num {
+  width: 3.5rem;
+}
+
+.table-tarieven table {
+  width: auto;
+}
+
+.table-tarieven th,
+.table-tarieven td {
+  white-space: nowrap;
+}
+
+.table-tarieven .grens {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.table-tarieven .grens .bedrag {
+  display: inline-block;
+  width: 5.5ch;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.table-tarieven-layout {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin: 1.25rem 0;
+}
+
+.table-tarieven-layout .table-tarieven table {
+  margin: 0;
+}
+
+.table-tarieven-layout > p {
+  /* start op de hoogte van de eerste gegevensrij, onder de kopregel */
+  margin-top: calc(0.95rem * 1.65 + 1.5rem + 1px);
+  margin-bottom: 0;
+}
+
+@media (max-width: 48rem) {
+  .table-tarieven-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .table-tarieven-layout > p {
+    margin-top: 0;
+  }
+}
+
+.table-financiering {
+  overflow-x: auto;
+}
+
+.table-financiering table {
+  width: auto;
+}
+
+.table-financiering col {
+  width: auto !important;
+}
+
+.table-financiering th,
+.table-financiering td {
+  white-space: nowrap;
+}
+
+.table-financiering td:nth-child(3) {
+  min-width: 14rem;
+  white-space: normal;
+}
+
+.table-besparingen col {
+  width: auto !important;
+}
+
+.table-besparingen th:nth-child(-n+4),
+.table-besparingen td:nth-child(-n+4) {
+  white-space: nowrap;
+}
+
+.table-besparingen td:nth-child(5) {
+  min-width: 15rem;
+  overflow-wrap: anywhere;
+}
+
 .table-wrap {
   overflow-x: auto;
+}
+
+.page-inkomenseffecten main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 1.5rem;
+}
+
+.page-inkomenseffecten main > h1 {
+  margin-bottom: 0;
+}
+
+.inkomenseffecten__opties {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.35rem;
+}
+
+.page-inkomenseffecten .inkomenseffecten__opties {
+  margin-left: auto;
+  justify-content: flex-end;
+}
+
+.inkomenseffecten {
+  flex: 0 0 100%;
+  table-layout: fixed;
+}
+
+.inkomenseffecten th {
+  padding: 0.2rem 0.35rem;
+  text-align: center;
+}
+
+.inkomenseffecten__optie {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.55rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.inkomenseffecten__optie input {
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.inkomenseffecten__optie:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--card-tint);
+}
+
+.inkomenseffecten__graph {
+  padding: 0.75rem 1rem 1rem;
+}
+
+.inkomenseffecten__chart {
+  display: block;
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  margin: 0 auto;
 }
 
 ul,
@@ -179,7 +573,7 @@ blockquote {
   padding: 1rem 1.15rem;
   border: 1px solid var(--border);
   border-radius: 8px;
-  background: var(--card);
+  background: var(--card-tint);
   color: inherit;
   text-decoration: none;
 }
@@ -213,7 +607,26 @@ blockquote {
   }
 }
 
-form.calculator {
+.submenu-inline {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.6rem;
+  padding-left: 0;
+  list-style: none;
+}
+
+.submenu-inline li {
+  margin-bottom: 0.3rem;
+}
+
+.submenu-inline li + li::before {
+  content: "|";
+  margin-right: 0.6rem;
+  color: var(--muted);
+}
+
+form.calculator,
+form.contact {
   display: grid;
   gap: 0.85rem;
   margin: 1.5rem 0;
@@ -223,14 +636,33 @@ form.calculator {
   background: var(--card);
 }
 
-form.calculator label {
+form.contact {
+  background: var(--card-tint);
+}
+
+form.calculator label,
+form.contact label {
   display: grid;
   gap: 0.25rem;
   font-weight: 600;
 }
 
+form.contact label.contact-row {
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  align-items: center;
+  column-gap: 0.75rem;
+}
+
+@media (max-width: 32rem) {
+  form.contact label.contact-row {
+    grid-template-columns: 1fr;
+  }
+}
+
 form.calculator input,
-form.calculator select {
+form.calculator select,
+form.contact input,
+form.contact textarea {
   padding: 0.45rem 0.55rem;
   border: 1px solid var(--border);
   border-radius: 4px;
@@ -239,7 +671,132 @@ form.calculator select {
   font: inherit;
 }
 
-form.calculator button {
+form.contact input {
+  width: 100%;
+  max-width: 36rem;
+}
+
+form.contact textarea {
+  width: 100%;
+  max-width: none;
+  resize: vertical;
+}
+
+form.contact .required {
+  color: var(--required);
+}
+
+form.contact .contact-required-note {
+  justify-self: end;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 400;
+  text-align: right;
+}
+
+form.contact .contact-status {
+  margin: 0;
+  font-weight: 600;
+}
+
+form.contact .contact-status:empty {
+  display: none;
+}
+
+form.contact .contact-status.is-success {
+  color: #1a7f37;
+}
+
+form.contact .contact-status.is-error {
+  color: var(--required);
+}
+
+@media (prefers-color-scheme: dark) {
+  form.contact .contact-status.is-success {
+    color: #3fb950;
+  }
+}
+
+body.overlay-open {
+  overflow: hidden;
+}
+
+.overlay[hidden] {
+  display: none;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.overlay__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.overlay__panel {
+  position: relative;
+  width: min(52rem, 100%);
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.overlay__header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 1.5rem 0.5rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.overlay__header h2 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.overlay__content {
+  padding: 1.5rem;
+}
+
+.overlay__image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.overlay__close {
+  padding: 0.1rem 0.4rem;
+  border: 0;
+  background: none;
+  color: var(--text);
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.overlay__close:hover,
+.overlay__close:focus-visible {
+  color: var(--accent-dark);
+}
+
+form.calculator button,
+form.contact button {
   justify-self: start;
   padding: 0.55rem 1rem;
   border: 0;
@@ -252,7 +809,9 @@ form.calculator button {
 }
 
 form.calculator button:hover,
-form.calculator button:focus-visible {
+form.calculator button:focus-visible,
+form.contact button:hover,
+form.contact button:focus-visible {
   background: var(--accent-dark);
 }
 

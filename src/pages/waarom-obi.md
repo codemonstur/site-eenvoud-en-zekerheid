@@ -19,5 +19,3 @@ Een onvoorwaardelijk basisinkomen is individueel en kent geen tegenprestatie. Me
 ## Betaalbaar en uitvoerbaar
 
 Het voorstel is zo opgezet dat de lasten en baten inzichtelijk zijn en dat de inkomenseffecten aansluiten bij de gekozen doelen. Door regelingen te laten vervallen en de uitvoering te vereenvoudigen, ontstaan besparingen die de invoering mede mogelijk maken.
-
-<p><a href="ons-voorstel.html">&larr; Terug naar Ons voorstel</a></p>

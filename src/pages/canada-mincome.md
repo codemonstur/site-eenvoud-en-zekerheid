@@ -17,5 +17,3 @@ Latere heranalyses van de oorspronkelijke data vonden onder meer een kleine dali
 ## Relevantie
 
 MinCome is een belangrijke historische bron over gegarandeerde inkomens en negatieve inkomstenbelasting. Voor het Eenvoud en Zekerheid-voorstel is vooral relevant dat het project laat zien hoe langetermijneffecten kunnen worden onderzocht, maar het is geen test van een universeel onvoorwaardelijk basisinkomen.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

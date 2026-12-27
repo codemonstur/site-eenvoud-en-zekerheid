@@ -17,5 +17,3 @@ Deelnemers ervoeren meer financiële zekerheid en ruimte voor hun werk. Er is no
 ## Relevantie
 
 De Ierse pilot laat zien hoe een basisinkomen voor een specifieke sector kan worden vormgegeven. Het zegt weinig over de gevolgen van een algemeen basisinkomen voor de hele bevolking, omdat de doelgroep en de duur van het project beperkt zijn.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

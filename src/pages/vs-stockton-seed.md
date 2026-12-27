@@ -17,5 +17,3 @@ Het onderzoek vond in het eerste jaar een lagere inkomensvolatiliteit, minder ps
 ## Relevantie
 
 SEED laat zien dat een gerichte gegarandeerde uitkering stress en inkomensschommelingen kan verminderen. De groep was klein, de uitkering tijdelijk en de doelgroep afgebakend, waardoor de resultaten niet direct te vertalen zijn naar een permanent landelijk basisinkomen.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

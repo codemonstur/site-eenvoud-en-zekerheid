@@ -17,5 +17,3 @@ Het onderzoek geeft inzicht in de relatie tussen inkomensondersteuning en de gez
 ## Relevantie
 
 De resultaten zijn relevant voor het verband tussen bestaanszekerheid en gezondheid, maar niet direct te vertalen naar de brede sociaal-fiscale hervorming die Eenvoud en Zekerheid voorstelt.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

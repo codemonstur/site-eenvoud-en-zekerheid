@@ -9,19 +9,112 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header site-header--hero">
     <div class="site-header__inner">
       <span class="brand">Platform EENVOUD en ZEKERHEID</span>
       <nav aria-label="Hoofdmenu">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="ons-voorstel.html">Ons voorstel</a></li>
-          <li><a href="vermogen-belasten.html">Vermogen belasten</a></li>
-          <li><a href="experimenten.html">Experimenten</a></li>
-          <li><a href="andermans-ideeen.html">Andermans ideeën</a></li>
-          <li><a href="politiek-stelsel.html">Politiek stelsel</a></li>
-          <li><a href="partijprogrammas.html" aria-current="page">Partijprogramma's</a></li>
-          <li><a href="contact.html">Contact</a></li>
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html">Home</a></li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="ons-voorstel.html">Ons voorstel</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-ons-voorstel" aria-label="Submenu Ons voorstel openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-ons-voorstel">
+              <li><a href="definitie-basisinkomen.html">Definitie basisinkomen</a></li>
+              <li><a href="specificatie-bedragen.html">Specificatie bedragen</a></li>
+              <li><a href="apart-of-via-nib.html">Apart of via Negatieve I.B.?</a></li>
+              <li><a href="tarieven-inkomstenbelasting.html">Tarieven inkomstenbelasting</a></li>
+              <li><a href="financieringsoverzicht.html">Financieringsoverzicht</a></li>
+              <li><a href="lijst-besparingen.html">Lijst van de besparingen</a></li>
+              <li><a href="inkomenseffecten.html">Inkomenseffecten</a></li>
+              <li><a href="proefberekening.html">Proefberekening</a></li>
+              <li><a href="volledige-nota.html">Volledige tekst Nota E&amp;Z</a></li>
+              <li><a href="waarom-obi.html">Waarom een stelsel met OBi?</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="andermans-ideeen.html">Andermans ideeën</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-andermans-ideeen" aria-label="Submenu Andermans ideeën openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-andermans-ideeen">
+              <li><a href="nl2040-garantie-inkomen.html">NL2040 Garantie-inkomen</a></li>
+              <li><a href="ipe-huishoudtoeslagen.html">IPE Huishoudtoe(s)lagen</a></li>
+              <li><a href="wouter-keller-standaardtoelage.html">Wouter Keller Standaardtoelage</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="experimenten.html">Experimenten</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-experimenten" aria-label="Submenu Experimenten openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-experimenten">
+              <li><a href="nl-gemeenten-regelluwe-bijstand.html">NL gemeenten regelluwe bijstand</a></li>
+              <li><a href="nl-universiteit-leiden-lab-experiment.html">NL Univ. Leiden lab-experiment</a></li>
+              <li><a href="canada-mincome.html">Canada MinCome project</a></li>
+              <li><a href="finland-werklozen.html">Finland werklozen</a></li>
+              <li><a href="ierland-kunstenaars.html">Ierland kunstenaars</a></li>
+              <li><a href="vs-gezondheid-jonge-minima.html">VS gezondheid jonge minima</a></li>
+              <li><a href="duitsland-diw-grundeinkommen.html">Duitsland DIW Grundeinkommen</a></li>
+              <li><a href="ez-pilotproject.html">E&amp;Z voorstel pilotproject</a></li>
+              <li><a href="vs-stockton-seed.html">VS Stockton SEED</a></li>
+              <li><a href="canada-ontario-basic-income-pilot.html">Canada Ontario Basic Income Pilot</a></li>
+              <li><a href="spanje-b-mincome.html">Spanje B-MINCOME</a></li>
+              <li><a href="duitsland-mein-grundeinkommen.html">Duitsland Mein Grundeinkommen</a></li>
+              <li><a href="vs-new-jersey-inkomensondersteuning.html">VS New Jersey Income Maintenance Experiment</a></li>
+              <li><a href="vs-gary-inkomensondersteuning.html">VS Gary Income Maintenance Experiment</a></li>
+              <li><a href="vs-rural-inkomensondersteuning.html">VS Rural Income Maintenance Experiment</a></li>
+              <li><a href="vs-seattle-denver-inkomensondersteuning.html">VS Seattle-Denver Income Maintenance Experiment</a></li>
+              <li><a href="vs-alaska-permanent-fund-dividend.html">VS Alaska Permanent Fund Dividend</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="vermogen-belasten.html">Vermogen belasten</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-vermogen-belasten" aria-label="Submenu Vermogen belasten openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-vermogen-belasten">
+              <li><a href="box-2.html">Box 2</a></li>
+              <li><a href="box-3.html">Box 3</a></li>
+              <li><a href="eigen-huis.html">Eigen huis</a></li>
+              <li><a href="erfbelasting.html">Erfbelasting</a></li>
+              <li><a href="schenkingen.html">Schenkingen</a></li>
+              <li><a href="bedrijfsopvolging.html">Bedrijfsopvolging</a></li>
+              <li><a href="pensioenvermogens.html">Pensioenvermogens</a></li>
+              <li><a href="betaaltax.html">Betaaltax</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="politiek-stelsel.html">Politiek stelsel</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-politiek-stelsel" aria-label="Submenu Politiek stelsel openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-politiek-stelsel">
+              <li><a href="tweede-kamer.html">Tweede Kamer</a></li>
+              <li><a href="eerste-kamer.html">Eerste Kamer</a></li>
+              <li><a href="provinciale-staten.html">Provinciale Staten</a></li>
+              <li><a href="onverenigbare-functies.html">Onverenigbare functies</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-submenu">
+            <div class="nav-item__row">
+              <a href="partijprogrammas.html" aria-current="page">Partijprogramma's</a>
+              <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-partijprogrammas" aria-label="Submenu Partijprogramma's openen">&#9662;</button>
+            </div>
+            <ul class="submenu" id="submenu-partijprogrammas">
+              <li><a href="pro.html">PRO (v/h GL en PvdA)</a></li>
+              <li><a href="vvd.html">VVD</a></li>
+              <li><a href="d66.html">D66</a></li>
+              <li><a href="bbb.html">BBB</a></li>
+              <li><a href="cda.html">CDA</a></li>
+              <li><a href="sgp.html">SGP</a></li>
+              <li><a href="christenunie.html">ChristenUnie (CU)</a></li>
+              <li><a href="volt.html">Volt</a></li>
+              <li><a href="ja21.html">JA21</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -42,155 +135,21 @@ zogenaamde ‘maatregelenpakket’ dat door de leiding van die partij ter
 doorrekening is aangeboden aan het Centraal Planbureau.</p>
 <p>Dit betekent dat partijen die niet om doorrekening hebben gevraagd in
 dit overzicht ontbreken.</p>
-<p>Zie het CPB-rapport: <a
-href="https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf"
-class="uri">https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf</a></p>
+<p>Zie het CPB rapport
+<a href="https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf" target="_blank" rel="noopener noreferrer">Keuzes
+in Kaart 2027-2030</a></p>
 <p>Geen van deze partijen had in 2025 plannen richting een basisinkomen.
 De Participatiewet blijft dan ook in alle programma’s in stand.</p>
 <p>Wel zijn er een paar bij, die een of meer inkomensafhankelijke
 toeslagen wilden afschaffen en vervangen door een vaste toelage, al of
 niet in de vorm van een VHK (Verzilverbare Heffingskorting), c.q. NIB
 (Negatieve Inkomstenbelasting).</p>
-<h2 id="overzicht-partijen">Overzicht partijen</h2>
-<ul>
-<li>PRO (v/h GL en PvdA)</li>
-<li>VVD</li>
-<li>D66</li>
-<li>BBB</li>
-<li>CDA</li>
-<li>SGP</li>
-<li>CU</li>
-<li>Volt</li>
-<li>JA21</li>
-</ul>
-<h2 id="pro-vh-gl-en-pvda">PRO (v/h GL en PvdA)</h2>
-<p><strong>Bijstand:</strong> PRO laat de Participatiewet vrijwel
-ongewijzigd. Wel wordt de ‘kostendelersnorm’ afgeschaft. De normbedragen
-gaan met ca 5% omhoog vanwege de verhoging van het minimumloon. Hoewel
-niet expliciet vermeld, valt aan te nemen dat de hieronder beschreven
-voorgenomen VHK (Verzilverbare heffingskorting) niet wordt gekort op de
-bijstandsuitkering.</p>
-<p><strong>Toeslagen:</strong> - <strong>ZT:</strong> Wordt afgeschaft.
-De in te voeren Verzilverbare Heffingskorting (VHK) moet dat kennelijk
-compenseren. Zie hieronder bij ‘Inkomstenbelasting’. -
-<strong>HT:</strong> Blijft in beginsel hetzelfde, maar wel wordt de
-hoogte ervan gekoppeld aan het minimumloon en wil PRO de stijging van de
-huurprijzen afremmen. - <strong>KGB/AKW:</strong> Beide regelingen
-worden afgeschaft. De ‘ALO-kop’ uit het KGB en de kindbedragen uit de
-beide regelingen worden omgezet in een VHK. In drie categorieën: 0-5
-jarigen (€ 320 pmnd), 6-11 jarigen (€ 340 pmnd) en 12-17 jarigen (€ 360
-pmnd). - <strong>KOT:</strong> PRO wil vier dagen gratis dagopvang voor
-kinderen jonger dan vier jaar en gratis buiten-schoolse opvang voor 4-
-tot en met 12-jarigen. De arbeidseis komt te vervallen. Het CPB
-schrijft: “De maatregel gaat gepaard met juridische risico’s en is
-uitvoeringstechnisch complex.” en waarschuwt dat -vanwege de krapte op
-de arbeidsmarkt- deze maatregel wellicht niet leidt tot meer gebruik van
-kinderopvang, maar slechts tot langere wachtlijsten.</p>
-<p><strong>Inkomstenbelasting:</strong> Vanwege de invoering van de
-Verzilverbare Heffingskorting(en) wil PRO een vijf-schijvenstelsel
-invoeren, dat er als volgt uitziet:</p>
-<table>
-<thead>
-<tr class="header">
-<th>Belastbaar inkomen</th>
-<th style="text-align: right;">Tarief</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>€ 0 – € 30.000</td>
-<td style="text-align: right;">30%</td>
-</tr>
-<tr class="even">
-<td>€ 30.000 – € 40.000</td>
-<td style="text-align: right;">40%</td>
-</tr>
-<tr class="odd">
-<td>€ 40.000 – € 70.000</td>
-<td style="text-align: right;">45%</td>
-</tr>
-<tr class="even">
-<td>€ 70.000 – € 100.000</td>
-<td style="text-align: right;">49,5%</td>
-</tr>
-<tr class="odd">
-<td>€ 100.000 en hoger</td>
-<td style="text-align: right;">55%</td>
-</tr>
-</tbody>
-</table>
-<p>Arbeidskorting: PRO wijzigt de vorm (bedragen en percentages van
-opbouw en afbouw) van deze heffingskorting, wat resulteert in een
-substantiële verlaging ervan. (Besparing 10 miljard)</p>
-<p>Algemene Hk: PRO wil het bedrag, het afbouwpunt en het
-afbouwpercentage hiervan verhogen. Dit resulteert in een substantiële
-lastenverlichting (4,6 miljard structureel).</p>
-<p>VHK: PRO wil een Verzilverbare Heffingskorting invoeren per
-huishouden. Aangezien de heffing van inkomstenbelasting in box 1 in
-beginsel op individuele grondslag is en blijft, nemen we aan dat
-samenwonenden deze VHK geheel of gedeeltelijk over kunnen dragen aan hun
-fiscale partner. Het bedrag per huishouden is € 2320 per jaar (€ 193,33
-pmnd). Voor een alleenstaande ouder (ALO) bedraagt de VHK € 4720 per
-jaar (€ 393,33 pmnd).</p>
-<h2 id="vvd">VVD</h2>
-<p><strong>Bijstand:</strong> De VVD bevriest de normbedragen van de
-bijstand gedurende twee jaar en koppelt ze daarna aan de inflatie in
-plaats van aan de ontwikkeling van het minimumloon. Ook wordt bezuinigd
-op de gemeentelijke budgetten voor re-integratieactiviteiten. Directe
-strafkorting op de uitkering wordt verplicht gesteld bij werkweigering
-zonder medische reden. In lokale armoederegelingen wordt de individuele
-inkomenstoeslag versoberd, evenals voorwaarden voor kwijtschelding van
-lokale lasten. Lokale collectieve zorgverzekeringen worden
-afgeschaft.</p>
-<p><strong>Toeslagen:</strong> - <strong>ZT:</strong> De vermogensgrens
-voor het recht op ZT wordt verlaagd van ruim € 146.000 naar € 38.500
-voor alleenstaanden. De ZT stijgt iets doordat de VVD het eigen risico
-verhoogt naar € 440 pjr. - <strong>HT:</strong> De VVD versobert de HT
-door verlaging van de kwaliteitskortingsgrens en de aftoppingsgrens. -
-<strong>AKW:</strong> Het recht op kinderbijslag wordt beperkt tot drie
-kinderen. De bedragen worden verhoogd met € 140 per jaar (€ 11,66 pmnd).
-- <strong>KGB:</strong> Ook deze toeslag wordt beperkt tot drie
-kinderen. De vermogensgrens voor het recht op KGB wordt verlaagd van
-ruim € 146.000 naar € 38.500 voor alleenstaanden. Kindbedragen worden
-verlaagd met € 400 pjr, maar het afbouwtraject wordt verlengd door
-verlaging van het afbouwpercentage. - <strong>KOT:</strong> Deze toeslag
-wordt voorzien van een urennorm. Men moet een minimumaantal uren werken
-en het aantal opvanguren wordt gemaximeerd op 230 uur per maand.</p>
-<p><strong>Inkomstenbelasting:</strong> Het tarief in de eerste schijf
-wordt verlaagd van 35,36% naar 32,74%. Het grensbedrag tussen de tweede
-en de derde schijf wordt verlaagd van € 82.760 naar € 74.880. De VVD
-verhoogt tijdelijk het bedrag van de IACK, die overigens volgens plan
-wordt afgeschaft.</p>
-<h2 id="d66">D66</h2>
-<p><strong>Bijstand:</strong> D66 laat de Participatiewet vrijwel
-ongewijzigd. Wel wordt de ‘kostendelersnorm’ afgeschaft. De normbedragen
-gaan met ca 5% omhoog vanwege de verhoging van het minimumloon.</p>
-<p><strong>Toeslagen:</strong> - <strong>ZT:</strong> Wordt afgeschaft
-(in acht jaar ‘uitgefaseerd’). Daartegenover wil D66 een verzilverbare
-heffingskorting invoeren van € 100 per volwassene per maand, wat
-aanzienlijk lager is dan het bedrag van de huidige maximale ZT (2027: €
-140 per maand). - <strong>HT:</strong> Blijft in beginsel hetzelfde,
-maar de kring van rechthebbenden wordt groter. Ook bewoners van
-onzelfstandige woonruimte krijgen bij D66 recht op HT. -
-<strong>KGB/AKW:</strong> Alle kinderbijslag wordt afhankelijk van het
-inkomen en vermogen van de ouders. De AKW wordt afgeschaft en het KGB
-wordt verruimd. De bedragen worden hoger voor alleenstaande ouders.
-Boven de inkomensdrempel worden de maximale bedragen sneller afgebouwd
-(met 12,5%). - <strong>KOT:</strong> De arbeidseis komt te vervallen en
-de vergoeding wordt een vast percentage (96%) en dus
-inkomensonafhankelijk.</p>
-<p><strong>Inkomstenbelasting:</strong> Het tarief in de eerste en
-tweede schijf wordt verlaagd (naar 33,38%, resp. 35,09%, structureel).
-En er komt een nieuwe vierde schijf voor inkomens vanaf € 133.000 bruto
-per jaar. Tarief 55%. De zelfstandigenaftrek voor ZZP’ers wordt
-verdubbeld en de ureneis verlaagd.</p>
-<h2 id="overige-partijen">Overige partijen</h2>
-<p>De partijen BBB, CDA, SGP, CU, Volt en JA21 staan in het overzicht
-van het CPB-rapport. Hun gedetailleerde maatregelen zijn nog niet in
-deze pagina opgenomen.</p>
   </main>
   <footer class="site-footer">
-    <p>Platform Eenvoud en Zekerheid &mdash; eenvoud en zekerheid in de bestaanszekerheid.</p>
+    <p>Platform Eenvoud en Zekerheid &mdash; naar een begrijpelijk en effectief sociaal-fiscaal stelsel.</p>
   </footer>
+  <script src="js/menu.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/overlay.js" defer></script>
 </body>
 </html>

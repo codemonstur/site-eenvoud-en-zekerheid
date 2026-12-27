@@ -17,5 +17,3 @@ De onderzoekers vonden verbeteringen in welbevinden, vertrouwen en ervaren gezon
 ## Relevantie
 
 De Finse resultaten ondersteunen het belang van zekerheid en eenvoud in de inkomensondersteuning. Ze laten ook zien dat een experiment met een beperkte doelgroep en tijdelijke duur niet automatisch iets zegt over de effecten van een permanent landelijk basisinkomen.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

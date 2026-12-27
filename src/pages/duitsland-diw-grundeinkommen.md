@@ -17,5 +17,3 @@ De eerste resultaten wijzen op meer welbevinden en vertrouwen bij de deelnemers.
 ## Relevantie
 
 Het DIW-experiment levert wetenschappelijk relevante inzichten in de ervaringen van ontvangers. Omdat het om een kleine, tijdelijke groep gaat, kunnen de uitkomsten niet zonder meer worden gezien als de effecten van een landelijk en permanent onvoorwaardelijk basisinkomen.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>

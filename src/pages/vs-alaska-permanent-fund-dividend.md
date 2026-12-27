@@ -17,5 +17,3 @@ Het dividend wordt vaak aangehaald als bewijs dat een universele uitkering uitvo
 ## Relevantie
 
 Alaska laat zien dat een langdurige universele uitkering politiek en uitvoeringstechnisch mogelijk is. Het is een beleidsprogramma, geen experiment, en daardoor beperkt bruikbaar als bewijs voor de effecten van een maandelijks basisinkomen.
-
-<p><a href="experimenten.html">&larr; Terug naar Experimenten</a></p>
