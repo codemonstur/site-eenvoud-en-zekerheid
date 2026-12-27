@@ -2,7 +2,7 @@
 title: VVD
 ---
 
-**Bijstand:** De VVD bevriest de normbedragen van de bijstand gedurende twee jaar en koppelt ze daarna aan de inflatie in plaats van aan de ontwikkeling van het minimumloon. Ook wordt bezuinigd op de gemeentelijke budgetten voor re-integratieactiviteiten. Directe strafkorting op de uitkering wordt verplicht gesteld bij werkweigering zonder medische reden. In lokale armoederegelingen wordt de individuele inkomenstoeslag versoberd, evenals voorwaarden voor kwijtschelding van lokale lasten. Lokale collectieve zorgverzekeringen worden afgeschaft.
+**Bijstand:** De VVD bevriest de normbedragen van de bijstand gedurende twee jaar en koppelt ze daarna aan de inflatie in plaats van aan de ontwikkeling van het minimumloon. Ook wordt bezuinigd op de gemeentelijke budgetten voor re-integratieactiviteiten. Directe strafkorting op de uitkering wordt verplicht gesteld bij werkweigering zonder medische reden. In lokale armoederegelingen wordt de individuele inkomenstoeslag versoberd, evenals de voorwaarden voor kwijtschelding van lokale lasten. Lokale collectieve zorgverzekeringen worden afgeschaft.
 
 **Toeslagen:**
 

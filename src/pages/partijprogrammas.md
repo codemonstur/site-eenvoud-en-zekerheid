@@ -12,7 +12,7 @@ We baseren ons hierbij niet op het officiële, door het congres van de betreffen
 
 Dit betekent dat partijen die niet om doorrekening hebben gevraagd in dit overzicht ontbreken.
 
-Zie het CPB rapport <a href="https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf" target="_blank" rel="noopener noreferrer">Keuzes in Kaart 2027-2030</a>
+Zie het CPB rapport <a href="https://www.cpb.nl/system/files/cpbmedia/CPB-Keuzes-in-Kaart-2027-2030.pdf" target="_blank" rel="noopener noreferrer">Keuzes in Kaart 2027-2030</a>.
 
 Geen van deze partijen had in 2025 plannen richting een basisinkomen. De Participatiewet blijft dan ook in alle programma's in stand.
 

@@ -22,7 +22,7 @@ title: CDA
 
 Het CDA bevriest de heffingskortingen tijdens de kabinetsperiode. Voor de langere termijn:
 
-- **Arbeidskorting:** Deze wordt afhankelijk van het aantal gewerkte uren in plaats van het inkomen. De maximale arbeidskorting wordt uitgekeerd als iemand de volledige werkweek (op basis van een 36-urige werkweek) werkt en wordt lager als men minder uur werkt. De korting wordt verlaagd en inkomensonafhankelijk: voor ieder inkomen wordt de maximale arbeidskorting € 5.000.
+- **Arbeidskorting:** Deze wordt afhankelijk van het aantal gewerkte uren in plaats van het inkomen. De maximale arbeidskorting wordt uitgekeerd als iemand de volledige werkweek (op basis van een 36-urige werkweek) werkt en wordt lager als men minder uren werkt. De korting wordt verlaagd en inkomensonafhankelijk: voor ieder inkomen wordt de maximale arbeidskorting € 5.000.
 - **Algemene Hk:** De maximale algemene heffingskorting wordt verlaagd en inkomensonafhankelijk.
 
-Het CDA schaft de zelfstandigenaftrek, startersaftrek en willekeurige afschrijving starters af. Het tarief voor de mkb-winstvrijstelling wordt verlaagd naar 10%. Het tarief in box 2 wordt door het CDA verlaagd.
+Het CDA schaft de zelfstandigenaftrek, startersaftrek en willekeurige afschrijving voor starters af. Het tarief voor de mkb-winstvrijstelling wordt verlaagd naar 10%. Het tarief in box 2 wordt door het CDA verlaagd.
