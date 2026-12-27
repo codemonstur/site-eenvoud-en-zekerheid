@@ -1,7 +1,6 @@
 # eenvoud-en-zekerheid
 
-Static website about simplicity and certainty, built with pandoc and hosted on
-GitHub Pages.
+Static website about universal basic income.
 
 ## Structure
 
