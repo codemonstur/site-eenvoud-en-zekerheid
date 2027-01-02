@@ -6,6 +6,8 @@ title: Canada Ontario Basic Income Pilot
 
 De Ontario Basic Income Pilot startte in 2017 in Hamilton, Brantford, Thunder Bay en Lindsay. Ongeveer 4.000 mensen met een laag inkomen namen deel. Alleenstaanden konden tot C$16.989 per jaar krijgen en koppels tot C$24.027, verminderd met 50% van het verdiende inkomen; mensen met een beperking kregen een aanvullende tegemoetkoming. Het ging om een inkomensafhankelijke aanvulling, niet om een onvoorwaardelijk universeel basisinkomen. De nieuwe provinciale regering stopte het project in 2018; de laatste betalingen volgden in maart 2019.
 
+De provinciale regering van Ontario voerde het programma uit en financierde het; de geplande wetenschappelijke evaluatie werd opgezet door een onderzoeksteam onder leiding van St. Michael's Hospital en McMaster University.
+
 ## Doel
 
 Het project wilde armoede verminderen en de effecten op gezondheid, werk, opleiding en huisvesting van mensen met een laag inkomen onderzoeken.

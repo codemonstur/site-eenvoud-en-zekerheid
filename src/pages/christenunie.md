@@ -20,5 +20,3 @@ title: ChristenUnie (CU)
 - **Arbeidskorting:** Wordt gewijzigd (omgedoopt in 'Werkendenkorting'). De opbouw vindt voortaan plaats in één tranche, met 16,67% tot een belastbaar inkomen van € 30.000 per jaar en de afbouw vanaf dat inkomen met 8,33%, waardoor de nieuwe korting op nul uitkomt bij € 90.000 bruto pjr.
 - **Tariefwijzigingen in box 1:** 1e schijf tot € 45.000, tarief 33,3%; 2e schijf tot € 90.000, tarief 41,6%; 3e schijf vanaf € 90.000, tarief 49,9%.
 - **Aftrekposten ZZP'ers:** De CU schaft de zelfstandigenaftrek en startersaftrek af.
-
-Zie voor de inkomenseffecten het Dashboard Werkenden 2026.

@@ -6,6 +6,8 @@ title: VS Gary Income Maintenance Experiment
 
 Tussen 1971 en 1974 ontvingen ongeveer 1.800 huishoudens in Gary, Indiana, een gegarandeerd minimuminkomen met een afbouw bij stijgend eigen inkomen. De groep bestond voor een groot deel uit alleenstaande moeders. Het ging om een gerichte inkomensondersteuning en niet om een universeel basisinkomen.
 
+Het experiment werd uitgevoerd door de Indiana University en Mathematica Policy Research, in opdracht van en gefinancierd door het Amerikaanse Department of Health, Education, and Welfare (HEW).
+
 ## Doel
 
 Het onderzoek keek naar de effecten van een negatieve inkomstenbelasting op arbeidsaanbod, huwelijksbeslissingen en de ontwikkeling van kinderen.

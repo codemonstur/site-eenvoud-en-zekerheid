@@ -4,7 +4,7 @@ title: VS Stockton SEED
 
 ## Specificaties
 
-De Stockton Economic Empowerment Demonstration (SEED) vond plaats in Stockton, Californië, van februari 2019 tot en met januari 2021. 125 inwoners uit wijken onder het stedelijk mediane inkomen ontvingen gedurende 24 maanden $500 per maand, zonder voorwaarden. Het project werd particulier gefinancierd en begeleid door onderzoekers met een behandel- en controlegroep. Het ging om een gerichte uitkering voor een groep met een lager inkomen, niet om een universeel basisinkomen.
+De Stockton Economic Empowerment Demonstration (SEED) vond plaats in Stockton, Californië, van februari 2019 tot en met januari 2021. 125 inwoners uit wijken onder het stedelijk mediane inkomen ontvingen gedurende 24 maanden $500 per maand, zonder voorwaarden. Het project werd uitgevoerd door de stad Stockton in samenwerking met de Economic Security Project. Het onderzoek werd begeleid door Stacia Martin-West (University of Tennessee) en Amy Castro Baker (University of Pennsylvania), met een behandel- en controlegroep; de financiering kwam van de Economic Security Project en particuliere donateurs. Het ging om een gerichte uitkering voor een groep met een lager inkomen, niet om een universeel basisinkomen.
 
 ## Doel
 

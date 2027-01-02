@@ -2,8 +2,8 @@
 title: Politiek stelsel
 ---
 
-Niet alleen aan ons sociaal-fiscale stelsel valt het nodige te verbeteren, ook ons politieke stelsel zou best een opknapbeurt kunnen gebruiken.
+Ons voorstel voor een nieuw sociaal-fiscaal stelsel is ingrijpend en gericht op de langere termijn. Om tot zo'n fundamentele stelselwijziging te kunnen komen is een robuust bestuur nodig, dat voor die langere termijn de beleidslijnen uitzet en daar consequent uitvoering aan geeft. Aan die randvoorwaarde wordt naar onze mening niet voldaan en zal ook niet zo snel worden voldaan, tenzij we een paar noodzakelijke wijzigingen doorvoeren in het politieke en bestuurlijke stelsel.
 
-We zouden de versnippering van het parlement kunnen tegengaan en daarbij tevens de zware werkdruk van onze parlementsleden enigszins kunnen verlichten. We zouden onze volksvertegenwoordiging wat minder gevoelig maken voor de politieke waan van de dag. En zo zijn er wellicht nog wel meer verbeterpunten te bedenken.
+Ook op dat vlak hebben we daarom enkele voorstellen.
 
-Op een aantal onderdelen hebben we concrete voorstellen. Zie het menu.
+Ze zijn erop gericht om de versnippering van het parlement tegen te gaan en de zware werkdruk van de parlementsleden enigszins te verlichten. Wellicht kan op die manier de volksvertegenwoordiging wat minder gevoelig worden voor de politieke waan van de dag. De aandacht mag wel wat minder uitgaan naar de krant van gisteren en wat meer naar het Nederland van (over)morgen.

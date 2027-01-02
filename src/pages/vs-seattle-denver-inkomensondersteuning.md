@@ -6,6 +6,8 @@ title: VS Seattle-Denver Income Maintenance Experiment
 
 Tussen 1971 en 1982 ontvingen duizenden huishoudens in Seattle en Denver een gegarandeerd minimuminkomen met een afbouw bij stijgend eigen inkomen. Het experiment duurde veel langer dan de andere Amerikaanse inkomensondersteuningsexperimenten en kende verschillende varianten. Het ging om een gerichte negatieve inkomstenbelasting, niet om een onvoorwaardelijk universeel basisinkomen.
 
+Het experiment werd uitgevoerd door SRI International en Mathematica Policy Research in opdracht van de staten Washington en Colorado, met financiering van het Amerikaanse Department of Health, Education, and Welfare (HEW) en de staten.
+
 ## Doel
 
 Het experiment onderzocht de langetermijneffecten van een negatieve inkomstenbelasting op arbeidsaanbod, inkomen, gezinsvorming en andere uitkomsten.

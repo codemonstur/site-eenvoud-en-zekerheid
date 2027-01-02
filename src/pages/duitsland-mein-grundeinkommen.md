@@ -6,6 +6,8 @@ title: Duitsland Mein Grundeinkommen
 
 Sinds 2014 financiert Mein Grundeinkommen via crowdfunding basisinkomens voor willekeurig gekozen deelnemers, die gedurende een jaar een vast maandelijks bedrag van € 1.000 ontvangen. In de loop der jaren zijn honderden mensen op deze manier ondersteund. Het project is geen universeel stelsel en verschilt van het DIW-pilotproject, dat een wetenschappelijke opzet met een controlegroep heeft.
 
+De uitvoering is in handen van de vereniging Mein Grundeinkommen e.V.; de financiering verloopt via crowdfunding en donaties van particulieren.
+
 ## Doel
 
 Mein Grundeinkommen wil individuele vrijheid ervaarbaar maken, verhalen over basisinkomen verzamelen en het maatschappelijke debat over een onvoorwaardelijk basisinkomen voeden.

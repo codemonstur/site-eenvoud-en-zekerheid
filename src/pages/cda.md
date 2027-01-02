@@ -7,18 +7,22 @@ title: CDA
 **Toeslagen:**
 
 - **ZT:** Die stijgt iets doordat het CDA het eigen risico verhoogt naar € 440 pjr. De vermogensgrens voor het recht op ZT wordt verlaagd van ruim € 146.000 naar € 65.000 voor alleenstaanden. Voor paren van € 184.600 naar € 100.000.
-- **HT:** Het CDA verlaagt de eigen bijdrage in de huurtoeslag met € 13 per maand. De vermogensgrens voor het recht op HT wordt verhoogd van ruim € 38.500 naar € 65.000 voor alleenstaanden. Voor paren van € 77.000 naar € 100.000.
+- **HT:** Het CDA verlaagt de eigen bijdrage in de huurtoeslag met €&nbsp;13 per maand. De vermogensgrens voor het recht op HT wordt verhoogd van ruim €&nbsp;38.500 naar €&nbsp;65.000 voor alleenstaanden. Voor paren van €&nbsp;77.000 naar €&nbsp;100.000.
 - **AKW:** Het jaarbedrag voor deze kinderbijslag wordt door het CDA met € 520 verhoogd.
 - **KGB:** De vaste kindbedragen worden verlaagd (met € 410 pjr), evenals de ALO-kop (met € 250 pjr). De vermogensgrens voor het recht op KGB wordt verlaagd van ruim € 146.000 naar € 65.000 voor alleenstaanden. Voor paren van € 184.600 naar € 100.000.
 - **KOT:** Het CDA behoudt de inkomensafhankelijkheid - die per 2029 zou worden afgeschaft - in de kinderopvangtoeslag, maar legt de start van het afbouwpunt op € 90.000.
 
 **Inkomstenbelasting:** Het CDA wil het schijvenstelsel hervormen, zodat het er uiteindelijk als volgt komt uit te zien:
 
-| Belastbaar inkomen | Tarief |
-|---|---:|
-| € 0 – € 40.000 | 31,03% |
-| € 40.000 – € 70.000 | 39,57% |
-| € 70.000 en hoger | 48,57% |
+::: {.table-tarieven .table-belasting}
+
+| Schijf | Belastbaar inkomen | Tarief |
+|---|---|---:|
+| 1e | <span class="grens"><span class="euro">€</span> <span class="bedrag">0</span></span> – <span class="grens"><span class="euro">€</span> <span class="bedrag">40.000</span></span> | 31,03% |
+| 2e | <span class="grens"><span class="euro">€</span> <span class="bedrag">40.000</span></span> – <span class="grens"><span class="euro">€</span> <span class="bedrag">70.000</span></span> | 39,57% |
+| 3e | <span class="grens"><span class="euro">€</span> <span class="bedrag">70.000</span></span> en hoger | 48,57% |
+
+:::
 
 Het CDA bevriest de heffingskortingen tijdens de kabinetsperiode. Voor de langere termijn:
 

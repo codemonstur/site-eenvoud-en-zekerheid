@@ -1,45 +1,56 @@
-// Show the OBi vs NIB figure in a dismissible overlay over the current page.
+// Open document/image overlays in a dismissible dialog over the current page.
 (function () {
-  const trigger = document.querySelector('.nib-overlay-open');
-  const overlay = document.getElementById('nib-overlay');
-  const closeButton = overlay && overlay.querySelector('.overlay__close');
-  if (!trigger || !overlay) return;
+  const overlays = Array.from(document.querySelectorAll('.overlay'));
+  if (!overlays.length) return;
 
-  let isOpen = false;
+  let activeOverlay = null;
   let lastTrigger = null;
 
-  function hide() {
-    if (!isOpen) return;
-    isOpen = false;
-    overlay.hidden = true;
+  function hideActive(restoreFocus = true) {
+    if (!activeOverlay) return;
+    activeOverlay.hidden = true;
+    activeOverlay = null;
     document.body.classList.remove('overlay-open');
-    if (lastTrigger) lastTrigger.focus();
+    if (restoreFocus && lastTrigger) lastTrigger.focus();
   }
 
   function close() {
-    if (history.state && history.state.nibOverlay) {
-      history.back(); // triggers popstate -> hide()
+    if (history.state && history.state.overlayId) {
+      history.back(); // triggers popstate -> hideActive()
     } else {
-      hide();
+      hideActive();
     }
   }
 
-  function open(event) {
-    event.preventDefault();
+  function open(overlay, trigger) {
+    if (activeOverlay && activeOverlay !== overlay) hideActive(false);
     lastTrigger = trigger;
+    activeOverlay = overlay;
     overlay.hidden = false;
     document.body.classList.add('overlay-open');
-    isOpen = true;
-    history.pushState({ nibOverlay: true }, '', '#nib-overlay');
+    history.pushState({ overlayId: overlay.id }, '', '#' + overlay.id);
+    const closeButton = overlay.querySelector('.overlay__close');
     if (closeButton) closeButton.focus();
   }
 
-  trigger.addEventListener('click', open);
-  overlay.querySelectorAll('[data-close-overlay]').forEach((el) => {
-    el.addEventListener('click', close);
+  overlays.forEach((overlay) => {
+    overlay.querySelectorAll('[data-close-overlay]').forEach((el) => {
+      el.addEventListener('click', close);
+    });
   });
+
+  document.querySelectorAll('[data-overlay]').forEach((trigger) => {
+    trigger.addEventListener('click', (event) => {
+      const overlay = document.getElementById(trigger.dataset.overlay);
+      if (!overlay) return; // keep normal link navigation as fallback
+      event.preventDefault();
+      open(overlay, trigger);
+    });
+  });
+
   document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && isOpen) close();
+    if (event.key === 'Escape' && activeOverlay) close();
   });
-  window.addEventListener('popstate', hide); // browser "back" closes the overlay
+
+  window.addEventListener('popstate', () => hideActive()); // browser "back" closes the overlay
 })();

@@ -6,6 +6,8 @@ title: Duitsland DIW Grundeinkommen
 
 Het Duitse onderzoeksinstituut DIW voerde tussen 2020 en 2023 een pilotproject uit met een basisinkomen voor 122 deelnemers. Zij ontvingen maandelijks € 1.200 gedurende drie jaar, terwijl een controlegroep geen basisinkomen ontving. De groep was klein en de uitkering was tijdelijk.
 
+Het pilotproject was een samenwerking tussen het DIW Berlin en de vereniging Mein Grundeinkommen. De uitkeringen werden via crowdfunding uit particuliere donaties gefinancierd; het wetenschappelijk onderzoek werd uitgevoerd door het DIW Berlin.
+
 ## Doel
 
 Het onderzoek wilde de effecten van een onvoorwaardelijk basisinkomen op werk, welbevinden, financiële situatie en sociale relaties in kaart brengen.

@@ -1,19 +1,21 @@
 ---
-title: VS gezondheid jonge minima
+title: VS welzijn jonge minima
 ---
 
 ## Specificaties
 
-In de Verenigde Staten is onderzoek gedaan naar de effecten van tijdelijke financiële ondersteuning op de gezondheid en ontwikkeling van jonge kinderen en hun moeders in gezinnen met een laag inkomen. De ondersteuning was gericht op een specifieke doelgroep en had een beperkte looptijd. Het ging niet om een universeel onvoorwaardelijk basisinkomen.
+Het onderzoek, de 'Unconditional Cash Study', werd uitgevoerd door OpenResearch, een Amerikaanse non-profitorganisatie voor onderzoek, in samenwerking met wetenschappelijke onderzoekers van onder meer de University of Illinois at Urbana-Champaign, University of California, Berkeley, University of Michigan en University of Toronto. De financiering kwam van OpenResearch, onder meer met steun van OpenAI en Sam Altman.
+
+De studie vond plaats in 19 county's in Illinois en Texas. 3.000 volwassenen van 21 tot 40 jaar met een huishoudinkomen onder 300% van de Amerikaanse armoedegrens deden mee. 1.000 van hen ontvingen van november 2020 tot en met oktober 2023 onvoorwaardelijk $1.000 per maand; de controlegroep van 2.000 deelnemers ontving $50 per maand. Het ging om tijdelijke steun aan een afgebakende doelgroep, niet om een universeel basisinkomen.
 
 ## Doel
 
-Het onderzoek wilde nagaan of meer financiële zekerheid in de eerste levensjaren bijdraagt aan betere gezondheid, ontwikkeling en welbevinden van jonge kinderen en hun ouders.
+OpenResearch wilde nagaan hoe langdurige onvoorwaardelijke financiële steun het leven van mensen verandert, waaronder hun financiën, arbeid, welzijn, gezondheid, kinderen en opvoeding.
 
 ## Resultaten
 
-Het onderzoek geeft inzicht in de relatie tussen inkomensondersteuning en de gezondheid en ontwikkeling van kinderen. De uitkomsten zijn verbonden met de specifieke doelgroep, de tijdelijke ondersteuning en de Amerikaanse context.
+Ouders besteedden meer aan hun kinderen en aan basisbehoeften en verbeterden hun opvoedpraktijken (meer toezicht en minder lijfstraffen), vooral in de laagste inkomensgroepen en bij alleenstaande ouders. Zij maakten ook meer gebruik van medische en tandheelkundige zorg, al werden er geen significante effecten op de fysieke gezondheid gemeten. De ervaren stress nam aanvankelijk af, maar liep in de loop van het programma weer op. De effecten op academische prestaties en het gemelde gedrag van kinderen waren in de korte onderzoeksperiode beperkt en gemengd. De ontvangers werkten gemiddeld 1,3 uur per week minder en waren 2 procentpunt minder vaak aan het werk; wel zochten zij actiever naar werk dat bij hun situatie paste.
 
 ## Relevantie
 
-De resultaten zijn relevant voor het verband tussen bestaanszekerheid en gezondheid, maar niet direct te vertalen naar de brede sociaal-fiscale hervorming die Eenvoud en Zekerheid voorstelt.
+De studie laat zien dat onvoorwaardelijke steun bestaanszekerheid en opvoeding kan ondersteunen, maar dat effecten op gezondheid en ontwikkeling van kinderen op de korte termijn beperkt en gemengd zijn. Door de afgebakende doelgroep, de tijdelijke duur van drie jaar en de Amerikaanse context zijn de uitkomsten niet direct te vertalen naar een permanent, universeel basisinkomen of naar het voorstel van Eenvoud en Zekerheid.

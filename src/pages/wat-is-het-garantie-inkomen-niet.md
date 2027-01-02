@@ -11,7 +11,7 @@ title: Wat is het Garantie-inkomen (niet)?
     <li><a href="waarom-een-arbeidsplicht.html">Arbeidsplicht</a></li>
   </ul>
 </nav>
-<p>Het basisinkomen zoals wij dat voorstellen kan ook worden beschouwd als een vaste (d.w.z. inkomensonafhankelijke) heffingskorting, waarvan een eventueel restant (&#x27;verzilveringstekort&#x27;) kan worden uitbetaald. Zoals dat <a href="plaatje-obi-vs-nib.pdf" class="nib-overlay-open" target="_blank" rel="noopener noreferrer" style="text-decoration: underline">hier</a> is toegelicht.<br>
+<p>Het basisinkomen zoals wij dat voorstellen kan ook worden beschouwd als een vaste (d.w.z. inkomensonafhankelijke) heffingskorting, waarvan een eventueel restant (&#x27;verzilveringstekort&#x27;) kan worden uitbetaald. Zoals dat <a href="plaatje-obi-vs-nib.pdf" class="nib-overlay-open" data-overlay="nib-overlay" target="_blank" rel="noopener noreferrer" style="text-decoration: underline">hier</a> is toegelicht.<br>
 Het &#x27;Garantie-inkomen&#x27; van NL2040 is niet zo&#x27;n vaste heffingskorting, maar het eventueel uit te betalen eventuele verzilveringstekort. Twee keer &#x27;eventueel&#x27;, want als er geen verzilveringstekort is valt er niets uit te betalen en als er wél een verzilveringstekort is, dan is uitbetaling daarvan niet vanzelfsprekend, want er zijn voorwaarden aan verbonden in de vorm van een arbeidsplicht en een vermogenstoets.</p>
 <p>De formule die NL2040 hanteert voor de berekening van h<span style="font-weight: normal">et verzilveringstekort </span>luidt als volgt: <span style="font-size: 1.25rem">B = G – t*Y</span></p>
 <p>B : bedrag van het verzilveringstekort c.q. garantieinkomen <span style="text-decoration: none">(indien</span> positief)<br>
